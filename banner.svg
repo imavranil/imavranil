@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="Avranil Sengupta, QA lead and test automation engineer">
+<rect width="1200" height="340" rx="14" fill="#14232b"/>
+<g font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<text x="48" y="104" font-size="64" font-weight="700" fill="#fbf6ea">Avranil Sengupta</text>
+<text x="50" y="150" font-size="26" fill="#c4d0d1">QA lead and test automation engineer</text>
+<g transform="translate(48 198)"><rect width="174" height="94" rx="8" fill="#1f343e"/><rect width="174" height="8" rx="4" fill="#f2b134"/><text x="14" y="46" font-size="20" font-weight="700" fill="#fbf6ea">Playwright</text><text x="14" y="74" font-size="16" fill="#c4d0d1">UI automation</text></g>
+<g transform="translate(234 198)"><rect width="174" height="94" rx="8" fill="#1f343e"/><rect width="174" height="8" rx="4" fill="#e8743b"/><text x="14" y="46" font-size="20" font-weight="700" fill="#fbf6ea">Cypress</text><text x="14" y="74" font-size="16" fill="#c4d0d1">UI automation</text></g>
+<g transform="translate(420 198)"><rect width="174" height="94" rx="8" fill="#1f343e"/><rect width="174" height="8" rx="4" fill="#d64550"/><text x="14" y="46" font-size="20" font-weight="700" fill="#fbf6ea">Postman</text><text x="14" y="74" font-size="16" fill="#c4d0d1">REST API testing</text></g>
+<g transform="translate(606 198)"><rect width="174" height="94" rx="8" fill="#1f343e"/><rect width="174" height="8" rx="4" fill="#4f9d8f"/><text x="14" y="46" font-size="20" font-weight="700" fill="#fbf6ea">GitHub Actions</text><text x="14" y="74" font-size="16" fill="#c4d0d1">Tests in CI/CD</text></g>
+<g transform="translate(792 198)"><rect width="174" height="94" rx="8" fill="#1f343e"/><rect width="174" height="8" rx="4" fill="#3c7ea6"/><text x="14" y="46" font-size="20" font-weight="700" fill="#fbf6ea">FACETS + EDI</text><text x="14" y="74" font-size="16" fill="#c4d0d1">Healthcare claims</text></g>
+<g transform="translate(978 198)"><rect width="174" height="94" rx="8" fill="#1f343e"/><rect width="174" height="8" rx="4" fill="#8a6fb0"/><text x="14" y="46" font-size="20" font-weight="700" fill="#fbf6ea">AI testing</text><text x="14" y="74" font-size="16" fill="#c4d0d1">Agents and GenAI</text></g>
+</g>
+</svg>
